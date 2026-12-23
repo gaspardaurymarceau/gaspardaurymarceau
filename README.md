@@ -7,7 +7,8 @@
 
 ### Languages I use
 
-- OCaml (the language I'm the most passionnate about)
-- Java (mainly for programming classes, but helps for some serious projects)
+- Java and OCaml (mainly for programming classes, but helps in some projects)
+- C (on CodeForces, to improve my problem-solving skills)
+- Rust (learning it with projects) 
 - Bash (because custom commands rock !)
 - HTML/CSS (rarely)
